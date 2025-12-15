@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>Gui</class>
+ <widget class="QMainWindow" name="gui">
+  <property name="windowFlags">
+   <set>CustomizeWindowHint|FramelessWindowHint</set>
+  </property>
+  <property name="windowState">
+   <set>WindowFullScreen</set>
+  </property>
+  <widget class="QWidget" name="overall_content">
+   <layout class="QVBoxLayout" name="overall_layout">
+    <item row="0">
+     <widget class="QWidget" name="menu_content">
+      <layout class="QHBoxLayout" name="menu_layout">
+       <item row="0">
+        <widget class="QLabel">
+         <property name="wordWrap">
+          <bool>true</bool>
+         </property>
+         <property name="alignment">
+          <set>AlignCenter</set>
+         </property>
+         <property name="text">
+          <string>Hey there,
+beautiful ;)</string>
+         </property>
+        </widget>
+       </item>
+       <item row="1">
+        <widget class="QLabel" name="curr_time_lbl">
+         <property name="wordWrap">
+          <bool>true</bool>
+         </property>
+         <property name="alignment">
+          <set>AlignCenter</set>
+         </property>
+        </widget>
+       </item>
+      </layout>
+     </widget>
+    </item>
+    <item row="1">
+     <widget class="SoundFilePlaybackPage" name="sound_file_playback_page"/>
+    </item>
+   </layout>
+  </widget>
+ </widget>
+ <customwidgets>
+  <customwidget>
+    <class>SoundFilePlaybackPage</class>
+    <header>scripts.SoundFilePlaybackPage</header>
+  </customwidget>
+ </customwidgets>
+ <resources/>
+ <connections/>
+</ui>
